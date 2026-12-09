@@ -452,12 +452,12 @@
             // 
             this.btnPasteY.FlatAppearance.BorderSize = 0;
             this.btnPasteY.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnPasteY.Image = global::GKGenetix.UI.Properties.Resources.paste;
             this.btnPasteY.Location = new System.Drawing.Point(0, 0);
             this.btnPasteY.Margin = new System.Windows.Forms.Padding(0);
             this.btnPasteY.Name = "btnPasteY";
             this.btnPasteY.Size = new System.Drawing.Size(30, 30);
             this.btnPasteY.TabIndex = 2;
+            this.btnPasteY.Text = "Paste";
             this.btnPasteY.UseVisualStyleBackColor = true;
             this.btnPasteY.Click += new System.EventHandler(this.btnPasteY_Click);
             // 
@@ -465,12 +465,12 @@
             // 
             this.btnClearY.FlatAppearance.BorderSize = 0;
             this.btnClearY.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnClearY.Image = global::GKGenetix.UI.Properties.Resources.eraser;
             this.btnClearY.Location = new System.Drawing.Point(30, 0);
             this.btnClearY.Margin = new System.Windows.Forms.Padding(0);
             this.btnClearY.Name = "btnClearY";
             this.btnClearY.Size = new System.Drawing.Size(30, 30);
             this.btnClearY.TabIndex = 3;
+            this.btnClearY.Text = "Clear";
             this.btnClearY.UseVisualStyleBackColor = true;
             this.btnClearY.Click += new System.EventHandler(this.btnClearY_Click);
             // 

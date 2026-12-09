@@ -19,7 +19,7 @@ namespace GKGenetix.UI.Forms
     public partial class IsoggYTreeFrm : GKWidget
     {
         #region Design components
-#pragma warning disable CS0169, CS0649, IDE0044, IDE0051
+#pragma warning disable CS0169, CS0649, IDE0044, IDE0051, CS0618
 
         private Label label1;
         private TreeView treeView1;
@@ -28,7 +28,7 @@ namespace GKGenetix.UI.Forms
         private Label lblyhg;
         private RichTextArea snpTextBox;
 
-#pragma warning restore CS0169, CS0649, IDE0044, IDE0051
+#pragma warning restore CS0169, CS0649, IDE0044, IDE0051, CS0618
         #endregion
 
 
@@ -103,7 +103,7 @@ namespace GKGenetix.UI.Forms
             ReloadData();
         }
 
-        private void BuildTree(TreeItem treeNode, ISOGGYTreeNode pnNode)
+        private static void BuildTree(TreeItem treeNode, ISOGGYTreeNode pnNode)
         {
             treeNode.Tag = pnNode;
 

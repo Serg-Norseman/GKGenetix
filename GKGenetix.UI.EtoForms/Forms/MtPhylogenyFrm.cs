@@ -19,7 +19,7 @@ namespace GKGenetix.UI.Forms
     public partial class MtPhylogenyFrm : GKWidget
     {
         #region Design components
-#pragma warning disable CS0169, CS0649, IDE0044, IDE0051
+#pragma warning disable CS0169, CS0649, IDE0044, IDE0051, CS0618
 
         private TreeView treeView1;
         private TextArea txtSNPs;
@@ -28,12 +28,11 @@ namespace GKGenetix.UI.Forms
         private RichTextArea snpTextBox;
         private Label lblKit;
 
-#pragma warning restore CS0169, CS0649, IDE0044, IDE0051
+#pragma warning restore CS0169, CS0649, IDE0044, IDE0051, CS0618
         #endregion
 
 
         private string kit = null;
-
 
         public static bool CanBeUsed(IList<TestRecord> selectedKits)
         {
@@ -98,7 +97,7 @@ namespace GKGenetix.UI.Forms
             ReloadData();
         }
 
-        private void BuildTree(TreeNode treeNode, MtDNAPhylogenyNode pnNode)
+        private static void BuildTree(TreeNode treeNode, MtDNAPhylogenyNode pnNode)
         {
             treeNode.Tag = pnNode;
 
@@ -116,11 +115,13 @@ namespace GKGenetix.UI.Forms
             }
         }
 
+        private static readonly char[] separator = new char[] { ',' };
+
         private void treeView1_AfterSelect(object sender, EventArgs e)
         {
             TreeNode node = treeView1.SelectedItem as TreeNode;
             var markers = ((MtDNAPhylogenyNode)node.Tag).Markers;
-            string[] snps = txtSNPs.Text.Split(new char[] { ',' });
+            string[] snps = txtSNPs.Text.Split(separator);
 
             var mtHgl = GKGenFuncs.GetMtHighlights(markers, snps);
 

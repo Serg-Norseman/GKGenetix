@@ -92,6 +92,7 @@ namespace GKGenetix.UI
             return (selItems.Count > 0) ? selItems[0] as T : null;
         }
 
+#pragma warning disable CS0618
         public static TreeNode FindByTag(this TreeView treeView, TreeNode rootNode, object tag)
         {
             foreach (TreeNode node in rootNode.Children) {
@@ -101,6 +102,7 @@ namespace GKGenetix.UI
             }
             return null;
         }
+#pragma warning restore CS0618
 
         public static void InitCommonStyles()
         {
